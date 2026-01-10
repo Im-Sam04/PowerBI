@@ -93,9 +93,4 @@ It helped me understand how data visualization can be used to analyze content tr
 ### Page 2 – Content Deep-Dive Analysis
 ![Page 2](Page2.png)
 
----
 
-## Author
-
-Samarth Gaikwad  
-Final Year Engineering Student – AI & Data Science
